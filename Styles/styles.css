@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    background: #fff;
+    color: #333;
+  }
+  
+  .container {
+    width: 90%;
+    margin: auto;
+  }
+  
+  /* Header */
+  header {
+    background: white;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .btn {
+    background: #00a8a8;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+  }
+  
+  .btn-outline {
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    padding: 10px 20px;
+  }
+  
+  /* Hero */
+  .hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .hero .overlay {
+    text-align: center;
+    color: white;
+    background: rgba(0,0,0,0.5);
+    padding: 40px;
+  }
+  
+  .hero h1 {
+    font-size: 2.5em;
+  }
+  
+  /* Services */
+  .services h2 {
+    text-align: center;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .card {
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  /* Consultation */
+  .consultation {
+    background: #f7fefe;
+    text-align: center;
+    padding: 40px;
+  }
+  
+  /* Team */
+  .team img {
+    border-radius: 50%;
+  }
+  
+  /* Booking */
+  .booking {
+    padding: 40px;
+    background: #fafafa;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #00a8a8;
+    color: white;
+  }
